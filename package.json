@@ -1,0 +1,23 @@
+{
+  "name": "recursion",
+  "version": "1.0.0",
+  "main": "fibonacci.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/scooterOS/recursion.git"
+  },
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/scooterOS/recursion/issues"
+  },
+  "homepage": "https://github.com/scooterOS/recursion#readme",
+  "description": "",
+  "devDependencies": {
+    "@jest/globals": "^30.5.2",
+    "jest": "^30.5.2"
+  }
+}
